@@ -2,8 +2,6 @@
 
 > A powerful Solana wallet analytics dashboard that lets you audit, visualize, and investigate on-chain activity in real time.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/ryoshi/v0-wallet-transaction-audit)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/o4RMPHoFG6h)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
@@ -47,7 +45,6 @@ Whether you are performing due diligence on a wallet, tracking your own DeFi act
 - **Blockchain Data**: [Helius API](https://helius.dev/)
 - **Forms**: [React Hook Form](https://react-hook-form.com/) + [Zod](https://zod.dev/)
 - **Package Manager**: [Bun](https://bun.sh/)
-- **Deployment**: [Vercel](https://vercel.com/)
 
 ---
 
@@ -150,19 +147,6 @@ v0-wallet-transaction-audit/
 | Variable | Required | Description |
 |---|---|---|
 | `HELIUS_API_KEY` | ✅ Yes | Your Helius API key for Solana RPC & transaction data |
-
----
-
-## 🌐 Deployment
-
-This project is ready to deploy on **Vercel** with zero configuration.
-
-1. Push your repository to GitHub.
-2. Import the project in [Vercel](https://vercel.com/new).
-3. Add the `HELIUS_API_KEY` environment variable in the Vercel dashboard.
-4. Click **Deploy**.
-
-Live deployment: **[https://vercel.com/ryoshi/v0-wallet-transaction-audit](https://vercel.com/ryoshi/v0-wallet-transaction-audit)**
 
 ---
 
